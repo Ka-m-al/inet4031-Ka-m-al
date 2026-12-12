@@ -1,0 +1,4 @@
+Analysis completed successfully!
+All basic data quality checks passed.
+Created 4 CSV files, 3 charts, and statistics.txt
+Results saved in: /home/kamal/inet4031-Ka-m-al/capstone/data-science/output
