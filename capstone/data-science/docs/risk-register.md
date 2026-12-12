@@ -10,11 +10,11 @@ Author: Kamal Abdi
 | R02 | Incorrect analysis results | High | Medium | High | Automated data quality checks | Low | Implemented |
 | R03 | Vulnerable dependencies | High | Medium | High | Run pip-audit | Medium | Remediated - no known vulnerabilities found |
 | R04 | Insecure Python code | High | Medium | High | Run Bandit security scans | Low | Mitigated - 1 low-severity finding remains |
-| R05 | Loss of project files | High | Medium | High | Git and VirtualBox snapshots | Low | Partially implemented |
+| R05 | Loss of project files | High | Medium | High | Git and VirtualBox snapshots | Low | Mitigated - Git push and snapshot completed |
 | R06 | Environment failure | High | Medium | High | Kubernetes health checks and checkpoints | Low | Implemented |
 | R07 | Exposed credentials | High | Medium | High | Exclude secrets from repository | Low | Mitigated - basic credential review passed |
 | R08 | Inconsistent analysis environment | Medium | High | High | Virtual environment and pinned dependencies | Low | Implemented |
-| R09 | Undetected code failures | High | Medium | High | Automated CI/CD testing | Low | Configured - awaiting CI verification |
+| R09 | Undetected code failures | High | Medium | High | Automated CI/CD testing | Low | Mitigated - GitHub Actions passed |
 | R10 | Missing audit evidence | Medium | High | High | Repeatable evidence collection script | Low | Implemented and verified |
 
 ## Risk Assessment

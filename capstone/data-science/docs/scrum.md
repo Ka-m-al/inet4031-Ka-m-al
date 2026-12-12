@@ -38,10 +38,20 @@ of the data science project.
 
 ## Remaining Tasks
 
-- Update security control statuses.
-- Update the risk register.
-- Complete project documentation.
-- Commit and push project files.
-- Verify the GitHub Actions workflow.
 - Create a pull request.
 - Complete final submission.
+
+
+## Final Verification
+
+- Project files committed and pushed to GitHub.
+- GitHub Actions workflow completed successfully.
+- Automated security scans and data analysis passed.
+- No known dependency vulnerabilities were reported.
+- One low-severity Bandit finding remains documented.
+- One Node.js deprecation warning was reported.
+- Analysis results were successfully uploaded as an artifact.
+- Pull request creation and final submission remain pending.
+
+GitHub Actions evidence:
+https://github.com/Ka-m-al/inet4031-Ka-m-al/actions/runs/48931091120

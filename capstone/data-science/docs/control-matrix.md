@@ -10,7 +10,7 @@ Author: Kamal Abdi
 | C02 | Data validation | Automated data quality checks | Verified |
 | C03 | Dependency management | Maintain requirements.txt | Implemented |
 | C04 | Environment isolation | Python virtual environment | Verified |
-| C05 | Version control | Git repository | In progress |
+| C05 | Version control | Git repository | Verified - committed and pushed to GitHub |
 | C06 | Change management | Separate kickoff branch | Verified |
 | C07 | Disaster recovery | VirtualBox snapshot | Verified |
 | C08 | Availability monitoring | Prometheus | Previously verified |
@@ -18,7 +18,7 @@ Author: Kamal Abdi
 | C10 | Secrets management | Exclude credentials from code | Verified - basic credential review passed |
 | C11 | Static code analysis | Bandit security scanning | Verified - 1 low-severity finding remains |
 | C12 | Dependency scanning | pip-audit | Verified - no known vulnerabilities found |
-| C13 | Automated testing | CI/CD pipeline | Configured - awaiting GitHub verification |
+| C13 | Automated testing | CI/CD pipeline | Verified - GitHub Actions passed |
 | C14 | Software inventory | Generate SBOM | Verified - 80 components documented |
 | C15 | Evidence collection | Automated evidence script | Verified - evidence collected successfully |
 
