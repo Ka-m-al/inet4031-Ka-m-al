@@ -1,0 +1,3 @@
+Weekly trend slope: -0.391
+P-value: 0.77206
+The slope estimates the weekly change in ticket volume. The p-value helps assess whether the synthetic data shows evidence of a linear trend.
